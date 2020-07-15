@@ -7,7 +7,7 @@ Zoom is a telecommunication tool that helps to connect people in various places.
 This guide assumes you have already downloaded Zoom for macOS.
 
 ## Reference
-
+<img width="880" alt="image" src="https://user-images.githubusercontent.com/66572669/87547449-1d1cf180-c679-11ea-916e-30c37bce128f.png">
 
 ## Task 1: How to create a meeting and invite someone via Mail
 
