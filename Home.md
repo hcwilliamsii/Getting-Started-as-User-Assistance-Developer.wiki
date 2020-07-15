@@ -21,8 +21,10 @@ This guide assumes you have already downloaded Zoom for macOS.
 
 ## Task 2: How to schedule a meeting
 
-1. From the Home page, click "Schedule".
+1. From the Home page, click "Schedule". <img width="92" alt="image" src="https://user-images.githubusercontent.com/66572669/87547847-b3e9ae00-c679-11ea-95a8-a0d45ba5856f.png">
+
 2. The Schedule Meeting window allows you to adjust the following settings for your meeting:
+
 * Topic - Enter a name for your meeting or topic here.
 * Date/Time - Set the date, time, and duration of your meeting here. Note that Zoom allows you to set it as a recurring meeting.
 * Meeting ID - You have the option of allowing Zoom to generate an ID or using your personal meeting ID.
