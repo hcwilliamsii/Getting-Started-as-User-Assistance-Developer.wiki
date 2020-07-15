@@ -14,7 +14,7 @@ This guide assumes you have already downloaded Zoom for macOS.
 1. From the Home screen, click "New Meeting". <img width="88" alt="image" src="https://user-images.githubusercontent.com/66572669/87546466-99163a00-c677-11ea-8fb7-4ec397feeddb.png">
 
 2. Click "Join With Computer Audio". Note: this option will automatically turn you microphone on.
-
+<img width="571" alt="image" src="https://user-images.githubusercontent.com/66572669/87547180-b7c90080-c678-11ea-8617-5b2e72fad803.png">
 
 3. Click the Email tab and select "Default Email".
 4. Enter an email address and click "Send".
