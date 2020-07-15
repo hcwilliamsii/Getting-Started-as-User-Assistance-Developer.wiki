@@ -11,9 +11,11 @@ This guide assumes you have already downloaded Zoom for macOS.
 
 ## Task 1: How to create a meeting and invite someone via Mail
 
-1. From the Home screen, click "New Meeting".
-<img width="88" alt="image" src="https://user-images.githubusercontent.com/66572669/87546466-99163a00-c677-11ea-8fb7-4ec397feeddb.png">
+1. From the Home screen, click "New Meeting". <img width="88" alt="image" src="https://user-images.githubusercontent.com/66572669/87546466-99163a00-c677-11ea-8fb7-4ec397feeddb.png">
+
 2. Click "Join With Computer Audio". Note: this option will automatically turn you microphone on.
+
+
 3. Click the Email tab and select "Default Email".
 4. Enter an email address and click "Send".
 
