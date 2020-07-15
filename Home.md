@@ -8,7 +8,6 @@ This guide assumes you have already downloaded Zoom for macOS.
 
 ## Reference
 
-![](https://images.app.goo.gl/nJb5capUAihhEPGj6)
 
 ## Task 1: How to create a meeting and invite someone via Mail
 
@@ -19,8 +18,22 @@ This guide assumes you have already downloaded Zoom for macOS.
 
 ## Task 2: How to schedule a meeting
 
-1. 
+1. From the Home page, click "Schedule".
+2. The Schedule Meeting window allows you to adjust the following settings for your meeting:
+* Topic - Enter a name for your meeting or topic here.
+* Date/Time - Set the date, time, and duration of your meeting here. Note that Zoom allows you to set it as a recurring meeting.
+* Meeting ID - You have the option of allowing Zoom to generate an ID or using your personal meeting ID.
+* Password - You can create a password or choose the default.
+* Video - 
+* Calendar
 
 ## Task 3: How to join a meeting
 
+1. From the Home page, click the Join button.
+2. When the Join Meeting window appears, enter the Meeting ID or Personal Link Name and enter your name if it is not populated.
+3. Click Join.
+
 ## Task 4: How to share your screen
+
+1. From the home screen, click Share Screen.
+2. When the window appears, enter your Sharing Key or your Meeting ID and click Share Screen.
