@@ -16,7 +16,8 @@ This guide assumes you have already downloaded Zoom for macOS.
 2. Click "Join With Computer Audio". Note: this option will automatically turn you microphone on.
 <img width="571" alt="image" src="https://user-images.githubusercontent.com/66572669/87547180-b7c90080-c678-11ea-8617-5b2e72fad803.png">
 
-3. Click the Email tab and select "Default Email".
+3. Click "Invite Others" <img width="98" alt="image" src="https://user-images.githubusercontent.com/66572669/87853670-f90c1b00-c8d9-11ea-8cf2-131fed53476f.png"> and select the email tab.
+
 4. Enter an email address and click "Send".
 
 ## Task 2: How to schedule a meeting
@@ -41,5 +42,12 @@ This guide assumes you have already downloaded Zoom for macOS.
 
 ## Task 4: How to share your screen
 
-1. From the home screen, click Share Screen.
+### From the home screen
+1. Click Share Screen.
 2. When the window appears, enter your Sharing Key or your Meeting ID and click Share Screen.
+
+### From the meeting screen
+1. Be sure to turn your camera off.
+2. The window that appears provides 3 pages of options for sharing your screen: Basic, Advanced, and Files.
+
+3. 
