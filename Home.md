@@ -24,13 +24,14 @@ This guide assumes you have already downloaded Zoom for macOS.
 1. From the Home page, click "Schedule". <img width="92" alt="image" src="https://user-images.githubusercontent.com/66572669/87547847-b3e9ae00-c679-11ea-95a8-a0d45ba5856f.png">
 
 2. The Schedule Meeting window allows you to adjust the following settings for your meeting:
+<img width="560" alt="image" src="https://user-images.githubusercontent.com/66572669/87548278-45592000-c67a-11ea-80cb-4a32c9eda375.png">
 
-* Topic - Enter a name for your meeting or topic here.
-* Date/Time - Set the date, time, and duration of your meeting here. Note that Zoom allows you to set it as a recurring meeting.
-* Meeting ID - You have the option of allowing Zoom to generate an ID or using your personal meeting ID.
-* Password - You can create a password or choose the default.
-* Video - 
-* Calendar
+* **Topic** - Enter a name for your meeting or topic here.
+* **Date/Time** - Set the date, time, and duration of your meeting here. Note that Zoom allows you to set it as a recurring meeting.
+* **Meeting ID** - You have the option of allowing Zoom to generate an ID or using your personal meeting ID.
+* **Password** - You can create a password or choose the default.
+* **Video** - 
+* **Calendar**
 
 ## Task 3: How to join a meeting
 
