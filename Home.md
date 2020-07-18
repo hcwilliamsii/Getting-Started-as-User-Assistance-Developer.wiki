@@ -5,10 +5,6 @@ Zoom is a telecommunication tool that helps to connect people in various places.
 
 ## Prerequisite
 This guide assumes you have already downloaded Zoom for macOS.
-
-## Reference
-<img width="880" alt="image" src="https://user-images.githubusercontent.com/66572669/87547449-1d1cf180-c679-11ea-916e-30c37bce128f.png">
-
 ## Task 1: How to create a meeting and invite someone via Mail
 
 1. From the Home screen, click "New Meeting". <img width="88" alt="image" src="https://user-images.githubusercontent.com/66572669/87546466-99163a00-c677-11ea-8fb7-4ec397feeddb.png">
@@ -50,6 +46,8 @@ This guide assumes you have already downloaded Zoom for macOS.
 1. Be sure to turn your camera off.
 2. The window that appears provides 3 pages of options for sharing your screen. 
 
+## Reference: The Basic, Advanced, and Files tabs of the Share Screen window.
+
 **Basic** - The options on this tab vary between your desktop screens and your individual windows. Make your selection and click share.
 
 <img width="980" alt="image" src="https://user-images.githubusercontent.com/66572669/87854431-f7ddec80-c8df-11ea-92e5-542c83ccb49d.png">
@@ -63,4 +61,6 @@ This guide assumes you have already downloaded Zoom for macOS.
 **Files** - This section allows you to select a file from a cloud service. Once you select your service, click Share and choose your file.
 
 <img width="979" alt="image" src="https://user-images.githubusercontent.com/66572669/87854496-6e7aea00-c8e0-11ea-8bfe-aa5eb4550d42.png">
+
+## Task 5: Adding Contacts
 
