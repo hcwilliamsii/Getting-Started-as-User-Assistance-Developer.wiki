@@ -48,6 +48,14 @@ This guide assumes you have already downloaded Zoom for macOS.
 
 ### From the meeting screen
 1. Be sure to turn your camera off.
-2. The window that appears provides 3 pages of options for sharing your screen: Basic, Advanced, and Files.
+2. The window that appears provides 3 pages of options for sharing your screen. 
+Basic.
+<img width="1121" alt="image" src="https://user-images.githubusercontent.com/66572669/87854207-4b4f3b00-c8de-11ea-97b5-82fc5ecade14.png">
+
+Advanced
+
+
+Files
+
 
 3. 
