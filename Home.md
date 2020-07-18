@@ -49,13 +49,18 @@ This guide assumes you have already downloaded Zoom for macOS.
 ### From the meeting screen
 1. Be sure to turn your camera off.
 2. The window that appears provides 3 pages of options for sharing your screen. 
-Basic.
+
+**Basic** - The options on this tab vary between your desktop screens and your individual windows. Make your selection and click share.
+
 <img width="980" alt="image" src="https://user-images.githubusercontent.com/66572669/87854431-f7ddec80-c8df-11ea-92e5-542c83ccb49d.png">
 
-Advanced
+
+**Advanced** - This tab allow you to share portions of your screen, your music or sound only, and content from a second camera if applicable. Once you make your selection, click Share.
+
 <img width="980" alt="image" src="https://user-images.githubusercontent.com/66572669/87854471-41c6d280-c8e0-11ea-8abb-b06574d5447a.png">
 
-Files
 
+**Files** - This section allows you to select a file from a cloud service. Once you select your service, click Share and choose your file.
 
-3. 
+<img width="979" alt="image" src="https://user-images.githubusercontent.com/66572669/87854496-6e7aea00-c8e0-11ea-8bfe-aa5eb4550d42.png">
+
